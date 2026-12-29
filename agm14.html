@@ -235,7 +235,7 @@ footer a{color:var(--on-dark)}
       </div>
 
       <fieldset class="field" id="fGen" aria-describedby="eGen">
-        <legend class="lb">您的戈友屆別<em>必填</em></legend>
+        <legend class="lb">您的戈友屆別<em>必填，可複選</em></legend>
         <div class="opts gens" id="gens"></div>
         <p class="err" id="eGen">請選擇您的戈友屆別</p>
       </fieldset>
@@ -338,9 +338,13 @@ const GENS = ["戈5","戈6","戈7","戈8","戈9","戈10","戈11","戈12","戈13"
 
 const $ = id => document.getElementById(id);
 const picked = n => (document.querySelector(`input[name=${n}]:checked`) || {}).value;
-$("gens").innerHTML = GENS.map(g => `<label${g === "還不是戈友" || g === "師長" ? ' class="w2"' : ""}><input type="radio" name="gen" value="${g}"><span>${g}</span></label>`).join("");
+$("gens").innerHTML = GENS.map(g => `<label${g === "還不是戈友" || g === "師長" ? ' class="w2"' : ""}><input type="checkbox" name="gen" value="${g}"><span>${g}</span></label>`).join("");
 $("name").addEventListener("input", () => $("fName").classList.remove("bad"));
-document.querySelectorAll("input[name=gen]").forEach(r => r.addEventListener("change", () => $("fGen").classList.remove("bad")));
+document.querySelectorAll("input[name=gen]").forEach((r, i, all) => r.addEventListener("change", () => {
+  $("fGen").classList.remove("bad");
+  // 「還不是戈友」和其他選項互斥
+  if (r.checked) all.forEach(o => { if ((o.value === "還不是戈友") !== (r.value === "還不是戈友")) o.checked = false; });
+}));
 document.querySelectorAll("input[name=att]").forEach(r => r.addEventListener("change", () => $("fAtt").classList.remove("bad")));
 
 const hint = $("msg").textContent;
@@ -349,9 +353,9 @@ const say = (t, fail) => { $("msg").textContent = t; $("msg").classList.toggle("
 $("form").addEventListener("submit", async e => {
   e.preventDefault();
   if ($("send").disabled) return;
-  const name = $("name").value.trim(), gen = picked("gen"), att = picked("att"), note = $("note").value.trim();
+  const name = $("name").value.trim(), gens = [...document.querySelectorAll("input[name=gen]:checked")].map(r => r.value), att = picked("att"), note = $("note").value.trim();
   $("fName").classList.toggle("bad", !name);
-  $("fGen").classList.toggle("bad", !gen);
+  $("fGen").classList.toggle("bad", !gens.length);
   $("fAtt").classList.toggle("bad", !att);
   const bad = document.querySelector(".field.bad");
   if (bad) { bad.scrollIntoView({ block: "center" }); bad.querySelector("input").focus({ preventScroll: true }); return; }
@@ -360,7 +364,7 @@ $("form").addEventListener("submit", async e => {
     $("send").disabled = true; $("send").textContent = "送出中…"; say(hint);
     try {
       await fetch(FORM.action, { method: "POST", mode: "no-cors",
-        body: new URLSearchParams({ [FORM.name]: name, [FORM.gen]: gen, [FORM.att]: att, [FORM.note]: note }) });
+        body: new URLSearchParams([[FORM.name, name], ...gens.map(g => [FORM.gen, g]), [FORM.att, att], [FORM.note, note]]) });
     } catch (err) {
       say("送出失敗，請檢查網路後再按一次「送出報名」。", true);
       return;
@@ -370,7 +374,7 @@ $("form").addEventListener("submit", async e => {
   $("dTitle").textContent = yes ? `${name}，1月20日見！` : `${name}，謝謝您的回覆`;
   $("dSub").textContent = !FORM.action ? "這是試填畫面，資料沒有送出。" : yes ? "已收到您的報名。晚上 19:30，臺大新月台。" : "這次沒能相聚，期待下次再見。";
   $("dMap").hidden = !yes;
-  $("dList").replaceChildren(...[["姓名／花名", name], ["戈友屆別", gen], ["是否出席", att], ...(note ? [["鼓勵或建議", note]] : [])]
+  $("dList").replaceChildren(...[["姓名／花名", name], ["戈友屆別", gens.join("、")], ["是否出席", att], ...(note ? [["鼓勵或建議", note]] : [])]
     .flatMap(([k, v]) => { const t = document.createElement("dt"), d = document.createElement("dd"); t.textContent = k; d.textContent = v; return [t, d]; }));
   $("form").hidden = true; $("done").hidden = false;
   $("rsvp").scrollIntoView(); $("dTitle").focus({ preventScroll: true });
