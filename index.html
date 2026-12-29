@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>台大EMBA戈友會｜第十三屆 延續傳統・連結戈友</title>
+<meta name="description" content="台大EMBA戈友會第十三屆（2026）會長晴天任內紀錄：傳承、章程任務、委員與幹部、戈友大家庭。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* 風格沿用「戈21 決選日分享」簡報：深棕黑底、朱紅強調、米白紙色頁、章節「壹貳參肆」 */
+:root{
+  --ink:#16110D; --dark:#221A12; --paper:#F3EADB; --sand:#D8CAB2;
+  --red:#C0341B; --wine:#7C1A1E; --amber:#E07B22;
+  --text:#2B2117; --muted:#7A6A57; --line:#E2D6C2;
+  --on-dark:#F3EADB; --on-dark-muted:#B8A890;
+  --serif:"Noto Serif TC",serif; --sans:"Noto Sans TC",sans-serif; --num:"Oswald","Noto Sans TC",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:var(--sans);color:var(--text);background:var(--paper);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.tbd{display:inline-block;font-size:.78em;font-weight:700;line-height:1.6;padding:0 .7em;border-radius:999px;border:1px dashed var(--amber);color:#A4520C;background:#FFF4E6;white-space:nowrap}
+
+/* 導覽列 */
+.nav{position:sticky;top:0;z-index:20;background:rgba(22,17,13,.92);backdrop-filter:blur(8px);color:var(--on-dark)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.seal{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--red);color:#fff;font:900 20px var(--serif);border-radius:3px;flex:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px}
+.nav li a{display:block;padding:6px 12px;border-radius:6px;text-decoration:none;font-size:15px;color:var(--on-dark-muted)}
+.nav li a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav li a b{font-family:var(--serif);color:var(--red);margin-right:4px}
+
+/* 封面 */
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--ink) url(img/hero.jpg) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,17,13,.92) 0%,rgba(22,17,13,.72) 45%,rgba(22,17,13,.25) 100%),linear-gradient(0deg,rgba(22,17,13,.85),rgba(22,17,13,0) 45%)}
+.hero .wrap{position:relative;width:100%;padding-top:110px;padding-bottom:72px}
+.hero .road{display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px;letter-spacing:.12em}
+.hero .road .seal{width:42px;height:42px;font-size:24px}
+.hero .kicker{margin:40px 0 10px;font-size:18px;letter-spacing:.08em;color:var(--on-dark)}
+.hero .kicker::before{content:"";display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:12px}
+.hero h1{margin:0;font:900 clamp(48px,8vw,96px)/1.15 var(--sans);letter-spacing:.08em}
+.hero h1 span{display:block;color:var(--red)}
+.hero .rule{width:min(420px,70%);height:2px;background:var(--red);margin:28px 0 22px}
+.hero .who{font-size:clamp(22px,2.6vw,30px);font-weight:900;letter-spacing:.12em}
+.hero .who small{display:block;font-size:16px;font-weight:400;letter-spacing:.06em;color:var(--on-dark-muted);margin-top:4px}
+
+/* 數字列 */
+.stats{background:var(--dark);color:var(--on-dark)}
+.stats .wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.stat.wait b{color:var(--on-dark-muted);border-bottom:2px dashed var(--amber);display:inline-block;padding-bottom:4px}
+.stat{padding:28px 18px;border-left:1px solid rgba(243,234,219,.1)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font:600 clamp(34px,4vw,48px)/1 var(--num);color:#fff}
+.stat b em{font-style:normal;color:var(--red)}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--on-dark-muted)}
+
+/* 會長的話 */
+.letter{padding:96px 0}
+.letter .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
+.letter figure{margin:0;position:relative}
+.letter figure img{border-radius:4px;aspect-ratio:536/700;object-fit:cover;filter:saturate(.95)}
+.letter figure::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--red);z-index:-1;border-radius:4px}
+.eyebrow{font:600 14px var(--num);letter-spacing:.3em;color:var(--red)}
+.letter blockquote{margin:14px 0 22px;font:600 clamp(22px,2.4vw,30px)/1.7 var(--serif);color:var(--ink)}
+.letter blockquote em{font-style:normal;color:var(--red)}
+.letter p{margin:0 0 12px;color:#5A4A3A;font-size:17px}
+.letter .sig{margin-top:20px;font-weight:900;letter-spacing:.1em}
+.letter .sig small{font-weight:400;color:var(--muted);margin-left:10px;letter-spacing:.04em}
+
+/* 章節頁 */
+.chapter{position:relative;color:#fff;background:var(--ink) center/cover no-repeat;min-height:380px;display:flex;align-items:center}
+.chapter::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,17,13,.92) 30%,rgba(22,17,13,.45))}
+.chapter .wrap{position:relative;display:flex;align-items:center;gap:40px;width:100%;padding-top:64px;padding-bottom:64px}
+.chapter .big{font:900 clamp(96px,14vw,168px)/1 var(--serif);color:var(--paper)}
+.chapter .bar{width:2px;align-self:stretch;background:var(--red)}
+.chapter .no{font-size:15px;letter-spacing:.5em;color:var(--on-dark-muted)}
+.chapter h2{margin:6px 0 8px;font:900 clamp(36px,5vw,54px)/1.2 var(--sans);letter-spacing:.2em}
+.chapter p{margin:0;font-size:18px;color:var(--on-dark)}
+
+/* 通用區塊 */
+.sec{padding:80px 0}
+.sec.dark{background:var(--dark);color:var(--on-dark)}
+.sec.cream{background:var(--paper)}
+.sec.white{background:#FBF7F0}
+.head{margin-bottom:36px;max-width:760px}
+.head h3{margin:8px 0 10px;font:900 clamp(26px,3vw,36px)/1.35 var(--sans);letter-spacing:.06em}
+.head h3 span{color:var(--red)}
+.head p{margin:0;color:var(--muted);font-size:17px}
+.dark .head p{color:var(--on-dark-muted)}
+
+/* 壹：任內時間軸 */
+.tline{position:relative;list-style:none;margin:0;padding:0}
+.tline::before{content:"";position:absolute;left:118px;top:8px;bottom:8px;width:2px;background:var(--sand)}
+.tline li{position:relative;display:grid;grid-template-columns:100px 1fr;gap:40px;padding:0 0 34px}
+.tline li::before{content:"";position:absolute;left:111px;top:10px;width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px var(--paper)}
+.tline li.next::before{background:var(--paper);border:2px solid var(--red)}
+.tline .d{font:600 18px/1.4 var(--num);color:var(--ink);text-align:right;letter-spacing:.04em}
+.tline .d small{display:block;font:400 13px var(--sans);color:var(--muted)}
+.tline h4{margin:0 0 4px;font-size:19px;letter-spacing:.03em}
+.tline h4 .tag{display:inline-block;margin-left:8px;font-size:12px;font-weight:700;color:#fff;background:var(--wine);padding:1px 10px;border-radius:999px;vertical-align:3px}
+.tline p{margin:0;color:#5A4A3A}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a{display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:700;text-decoration:none;color:var(--wine);border:1px solid var(--wine);border-radius:999px;padding:3px 12px;background:#fff}
+.links a:hover{background:var(--wine);color:#fff}
+.links a::after{content:"↗";font-weight:400}
+.links .tbd{font-size:13px}
+.interview{display:grid;grid-template-columns:1.1fr 1fr;gap:0;margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.interview figure{margin:0}
+.interview img{width:100%;height:100%;object-fit:cover;aspect-ratio:2064/1201}
+.interview figcaption{font-size:12px;color:var(--muted);padding:6px 12px}
+.interview .tx{padding:26px 28px}
+.interview .src{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--red)}
+.interview h4{margin:6px 0 12px;font-size:21px;line-height:1.4}
+.interview q{display:block;margin:0 0 12px;padding-left:14px;border-left:3px solid var(--red);font:600 16px/1.7 var(--serif);color:var(--ink);quotes:"「" "」"}
+.interview p{margin:0;font-size:14px;color:var(--muted)}
+/* 一個活動多張照片：大合照在前，活動過程照並排；每張依原比例分配寬度，高度一致、不裁切 */
+.tline .gallery{margin-top:14px;max-width:760px;display:grid;gap:10px}
+.tline .pics{display:flex;gap:8px}
+.tline .pics figure{margin:0;min-width:0}
+.tline .pics img{display:block;width:100%;height:auto;border-radius:4px}
+.tline .pics figcaption{font-size:13px;color:var(--muted);padding-top:6px}
+@media (max-width:600px){.tline .pics{flex-direction:column}.tline .pics figure{flex:none!important}}
+.tline .pic{margin-top:14px;max-width:560px;border-radius:4px;overflow:hidden}
+.tline .pic img{width:100%;height:auto}
+.tline .pic figcaption{font-size:13px;color:var(--muted);padding-top:6px}
+
+.voice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.voice div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);padding:18px 20px;border-radius:2px}
+.voice b{display:block;font-size:17px;margin-bottom:6px}
+.voice span{color:#5A4A3A;font-size:15px}
+
+/* 貳：章程任務 */
+.purpose{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:40px}
+.purpose div{border:1px solid rgba(243,234,219,.16);padding:18px;border-radius:2px}
+.purpose i{display:block;font:900 30px var(--serif);font-style:normal;color:var(--red);line-height:1}
+.purpose b{display:block;margin-top:8px;font-size:16px;color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-bottom:16px;font-size:14px;color:var(--on-dark-muted)}
+.tasks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.task{background:rgba(243,234,219,.05);border:1px solid rgba(243,234,219,.14);padding:20px 22px;border-radius:2px}
+.task .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.task h4{margin:0;font-size:18px;color:#fff}
+.task .rule{font-size:13px;color:var(--on-dark-muted);margin:4px 0 10px}
+.task ul{margin:0;padding-left:1.1em;font-size:15px;color:var(--on-dark)}
+.task li{margin-bottom:4px}
+.st{flex:none;font-size:12px;font-weight:900;letter-spacing:.06em;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.st.done{background:var(--red);color:#fff}
+.st.go{background:var(--amber);color:#2B1500}
+.st.tbd{border:1px dashed var(--on-dark-muted);color:var(--on-dark)}
+.issue{margin-top:28px;border:1px solid var(--wine);background:rgba(124,26,30,.25);padding:22px 24px;border-radius:2px}
+.issue h4{margin:0 0 8px;font-size:18px;color:#fff}
+.issue p{margin:0;color:var(--on-dark)}
+
+/* 參：夥伴 */
+.officers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.off{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:18px 20px;border-radius:2px}
+.off .mk{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--paper);font:900 20px var(--serif)}
+.off.lead .mk{background:var(--red);color:#fff}
+.off .r{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.08em}
+.off .nm{font-size:19px;font-weight:900;line-height:1.35}
+.off .nm small{font-size:14px;font-weight:400;color:var(--muted);margin-left:4px}
+.off p{margin:6px 0 0;font-size:14px;color:#5A4A3A;line-height:1.65}
+.off .new{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:var(--wine);border:1px solid var(--wine);border-radius:999px;padding:0 7px;vertical-align:2px}
+.subh{margin:56px 0 16px;font-size:22px;letter-spacing:.06em}
+.subh small{display:block;font-size:14px;font-weight:400;color:var(--muted);letter-spacing:0;margin-top:2px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+.tbl th,.tbl td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}
+.tbl th{background:var(--ink);color:var(--paper);font-weight:700;font-size:14px;letter-spacing:.06em}
+.tbl td:first-child{font:600 16px var(--num);color:var(--red);white-space:nowrap;width:90px}
+.tbl tr:last-child td{border-bottom:0}
+.tbl small{color:var(--muted)}
+.tbl-wrap{overflow-x:auto}
+details.more{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:2px}
+details.more summary{cursor:pointer;padding:14px 18px;font-weight:700;color:var(--wine)}
+details.more .in{padding:0 18px 18px}
+.mentors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mentor{background:#fff;border:1px solid var(--line);padding:14px 16px;border-radius:2px}
+.mentor .g{font:600 13px var(--num);color:var(--red);letter-spacing:.06em}
+.mentor b{display:block;font-size:17px}
+.mentor span{font-size:13px;color:var(--muted)}
+
+/* 肆：戈友大家庭 */
+.fam{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.bars{display:grid;gap:8px}
+.bar-row{display:grid;grid-template-columns:72px 1fr 44px;align-items:center;gap:12px;font-size:14px}
+.bar-row b{font-family:var(--num);font-weight:600;color:var(--on-dark)}
+.bar-row .track{height:12px;background:rgba(243,234,219,.08);border-radius:999px;overflow:hidden}
+.bar-row .track i{display:block;height:100%;background:var(--sand);border-radius:999px}
+.bar-row.new .track i{background:var(--red)}
+.bar-row.new b{color:var(--red)}
+.bar-row span{text-align:right;font-family:var(--num);color:#fff}
+.bar-row b small{display:block;font:400 11px var(--sans);color:var(--on-dark-muted);line-height:1.2}
+.aplus{margin-top:14px;padding:14px 16px;border:1px dashed rgba(243,234,219,.3);border-radius:2px}
+.aplus b{color:#fff;margin-right:10px}
+.aplus span{font-size:13px;color:var(--on-dark-muted)}
+.aplus div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.aplus em{font-style:normal;font-family:var(--num);font-size:14px;color:var(--on-dark);border:1px solid rgba(243,234,219,.2);border-radius:999px;padding:2px 12px}
+.welcome{background:var(--red);color:#fff;padding:28px;border-radius:2px}
+.welcome .n{font:600 72px/1 var(--num)}
+.welcome h4{margin:6px 0 8px;font-size:22px}
+.welcome p{margin:0 0 16px;opacity:.95}
+.abc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.abc div{background:rgba(0,0,0,.22);padding:10px;text-align:center;border-radius:2px}
+.abc b{display:block;font:600 28px var(--num)}
+.abc span{font-size:13px}
+.awards{margin-top:16px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.awards div{border:1px solid rgba(255,255,255,.35);padding:8px 10px;font-size:14px;text-align:center;border-radius:2px}
+/* 戈21 六隊：卡片同大小、同結構，避免任何一隊看起來比較重要 */
+.teams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.team21{display:flex;flex-direction:column;border:1px solid rgba(243,234,219,.16);border-radius:2px;overflow:hidden;background:rgba(243,234,219,.04)}
+.team21 .ph{aspect-ratio:3/2;background:rgba(243,234,219,.06);display:grid;place-items:center;color:var(--on-dark-muted);font-size:13px;border-bottom:1px solid rgba(243,234,219,.12)}
+.team21 .ph img{width:100%;height:100%;object-fit:contain;background:#000}
+.team21 .tx{padding:18px 20px 20px}
+.team21 .lb{display:flex;align-items:baseline;gap:10px}
+.team21 .lb b{font:600 30px/1 var(--num);color:var(--red)}
+.team21 .lb span{font-size:14px;color:var(--on-dark-muted)}
+.team21 h4{margin:10px 0 8px;font-size:18px;color:#fff;line-height:1.45}
+.team21 p{margin:0;font-size:14px;color:var(--on-dark);line-height:1.7}
+@media (max-width:960px){.teams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.teams{grid-template-columns:1fr}}
+.assets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:48px}
+.asset{border:1px solid rgba(243,234,219,.16);padding:22px;border-radius:2px}
+.asset i{font:900 26px var(--serif);font-style:normal;color:var(--red)}
+.asset h4{margin:6px 0 8px;font-size:18px;color:#fff}
+.asset p{margin:0;font-size:15px;color:var(--on-dark)}
+.asset a{color:var(--sand)}
+.yts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:40px}
+.yts figure{margin:0}
+.yts img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px;filter:saturate(.9)}
+.yts figcaption{font-size:12px;color:var(--on-dark-muted);padding-top:4px;text-align:center}
+
+/* 結尾 */
+.closing{position:relative;color:#fff;background:var(--ink) url(img/field.jpg) center/cover no-repeat;text-align:center;padding:140px 0 120px}
+.closing::before{content:"";position:absolute;inset:0;background:rgba(22,17,13,.55)}
+.closing .wrap{position:relative}
+.closing h2{margin:0;font:900 clamp(40px,6vw,72px)/1.25 var(--sans);letter-spacing:.14em}
+.closing h2 span{color:var(--red);display:block}
+.closing p{margin:22px auto 0;max-width:640px;font-size:18px;color:var(--on-dark)}
+.closing .next{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+.closing .next span{border:1px solid rgba(255,255,255,.5);padding:8px 16px;border-radius:999px;font-size:15px}
+footer{background:var(--ink);color:var(--on-dark-muted);font-size:13px;padding:24px 0;text-align:center}
+
+/* 平板／手機 */
+@media (max-width:960px){
+  .nav ul{display:none}
+  .stats .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat:nth-child(4){border-left:0}
+  .letter .wrap{grid-template-columns:1fr;gap:36px}
+  .letter figure{max-width:260px}
+  .purpose{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tasks,.officers,.fam,.voice,.assets,.interview{grid-template-columns:1fr}
+  .mentors{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .yts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat{border-left:0;border-top:1px solid rgba(243,234,219,.1);padding:20px 8px}
+  .chapter .wrap{gap:20px}
+  .tline::before{left:7px}
+  .tline li{grid-template-columns:1fr;gap:4px;padding-left:32px}
+  .tline li::before{left:0}
+  .tline .d{text-align:left}
+  .sec{padding:60px 0}
+  .letter{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="主選單">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="seal">戈</span>台大EMBA戈友會</a>
+    <ul>
+      <li><a href="#ch1"><b>壹</b>傳承</a></li>
+      <li><a href="#ch2"><b>貳</b>承諾</a></li>
+      <li><a href="#ch3"><b>參</b>夥伴</a></li>
+      <li><a href="#ch4"><b>肆</b>戈友</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="road"><span class="seal">戈</span>台大戈壁之路</div>
+    <div class="kicker">台大EMBA戈友會・第十三屆　2026</div>
+    <h1>延續傳統<span>連結戈友</span></h1>
+    <div class="rule"></div>
+    <div class="who">晴天　Will<small>第十三屆戈友會 會長</small></div>
+  </div>
+</header>
+
+<section class="stats" aria-label="本屆數字"><div class="wrap" id="statList"></div></section>
+
+<section class="letter">
+  <div class="wrap">
+    <figure><img src="img/will.jpg" alt="第十三屆戈友會會長 晴天 李明倫" width="536" height="700"></figure>
+    <div>
+      <div class="eyebrow">FROM THE PRESIDENT</div>
+      <blockquote>最難忘的，並不是 121 公里，<br>而是<em>一路上所看見的人</em>。</blockquote>
+      <p>大部分的人一開始參加戈壁，都是想挑戰自己、完成一件以前不敢想像的事。真正走進這段旅程後，才會看見執行團隊默默付出、歷屆學長姐無私陪伴、隊友之間互助和鼓勵。</p>
+      <p>戈壁結束後，又是一個新的開始。我從戈19 隊員、戈20 執行團隊，走到戈21 的戈友會會長，希望把曾經體驗過的美好繼續延續下去——陪伴而不過多干涉，把重要的想法和做法傳下去。</p>
+      <div class="sig">晴天　李明倫<small>第十三屆戈友會 會長</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 壹 傳承 -->
+<section class="chapter" id="ch1" style="background-image:url(img/yellowt-21.jpg)">
+  <div class="wrap">
+    <div class="big">壹</div><div class="bar"></div>
+    <div><div class="no">第 一 章</div><h2>傳承</h2><p>這一年，我們一起完成的事。</p></div>
+  </div>
+</section>
+<section class="sec cream">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">MILESTONES</div><h3>任內大事記<span>・2026</span></h3><p>從 1 月會長交接，到陪伴戈21 走完戈壁、迎接 50 位新戈友。空心圓點是接下來要完成的事。</p></div>
+    <ol class="tline" id="timeline"></ol>
+    <h3 class="subh">把戈壁精神說出去<small>以戈友會會長身分，對外分享台大戈壁的故事</small></h3>
+    <div class="interview">
+      <figure><img src="img/interview-30th.jpg" alt="左起：鐵人隊隊長王議德、戈友會會長李明倫、門外社社長翁筱筑" loading="lazy"><figcaption>左起：鐵人隊隊長王議德、戈友會會長李明倫、門外社社長翁筱筑（臺大EMBA 30 周年專書）</figcaption></figure>
+      <div class="tx">
+        <div class="src">臺大EMBA 30 周年專書・第四部｜連結</div>
+        <h4>跨場域的連結：門外社、戈友會與鐵人隊</h4>
+        <q>不是只有慢的人辛苦努力跑，快的人要降速、要去幫助後面的。一切都要以團隊為重。</q>
+        <q>因為跑戈壁真的太複雜了，只有跑過的人才知道怎麼帶。</q>
+        <div class="links" style="margin:0 0 14px"><a href="files/emba30-ch13.pdf" target="_blank" rel="noopener" download>下載專書章節 PDF（3 MB）</a></div>
+        <p>專書介紹戈友會：臺大EMBA No.033 社團，2014 年成立，凡完賽玄奘之路商學院戈壁挑戰者即為終身戈友；戈友會承擔經驗傳承與陪伴，延續「一起出發、一起到達」的精神。</p>
+      </div>
+    </div>
+    <div class="voice" id="voiceList"></div>
+  </div>
+</section>
+
+<!-- 貳 承諾 -->
+<section class="chapter" id="ch2" style="background-image:url(img/run.jpg)">
+  <div class="wrap">
+    <div class="big">貳</div><div class="bar"></div>
+    <div><div class="no">第 二 章</div><h2>承諾</h2><p>對照《戈友會組織章程》，本屆該做的事做到哪裡。</p></div>
+  </div>
+</section>
+<section class="sec dark">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">CHARTER</div><h3>章程四大宗旨</h3><p>依 2024/10/30 修訂之《台大EMBA戈友會組織章程》。</p></div>
+    <div class="purpose" id="purposeList"></div>
+    <div class="head" style="margin-bottom:16px"><h3>章程任務進度</h3></div>
+    <div class="legend"><span><span class="st done">完成</span>　已完成</span><span><span class="st go">進行中</span>　籌備或執行中</span><span><span class="st tbd">待確認</span>　資料還在確認</span></div>
+    <div class="tasks" id="taskList"></div>
+    <div class="issue" id="issueBox"></div>
+  </div>
+</section>
+
+<!-- 參 夥伴 -->
+<section class="chapter" id="ch3" style="background-image:url(img/hug.jpg)">
+  <div class="wrap">
+    <div class="big">參</div><div class="bar"></div>
+    <div><div class="no">第 三 章</div><h2>夥伴</h2><p>一個人跑得快，一群人跑得遠。</p></div>
+  </div>
+</section>
+<section class="sec white">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">OFFICERS</div><h3>第十三屆幹部</h3><p>任期 2026/1/1 – 12/31。除了章程規定的職務，本屆新設資訊、公關、活動、醫療四長，讓戈友會不只服務戈壁挑戰隊，也照顧每一屆戈友。</p></div>
+    <div class="officers" id="officerList"></div>
+
+    <h3 class="subh">第十三屆戈友會委員<small>章程規定：每屆推派代表 1 人，最近四屆推派 2 人；任期一年，連選得連任。</small></h3>
+    <div class="tbl-wrap"><table class="tbl"><thead><tr><th>屆別</th><th>委員</th></tr></thead><tbody id="committee"></tbody></table></div>
+    <details class="more"><summary>歷屆委員（第九～十二屆）</summary><div class="in tbl-wrap"><table class="tbl"><thead><tr><th>屆別</th><th>第十二屆</th><th>第十一屆</th><th>第十屆</th><th>第九屆</th></tr></thead><tbody id="committeeHist"></tbody></table></div></details>
+
+    <h3 class="subh">歷屆院領導<small>帶領台大挑戰隊走上戈壁的院領導。</small></h3>
+    <div class="mentors" id="mentorList"></div>
+  </div>
+</section>
+
+<!-- 肆 戈友大家庭 -->
+<section class="chapter" id="ch4" style="background-image:url(img/dance.jpg)">
+  <div class="wrap">
+    <div class="big">肆</div><div class="bar"></div>
+    <div><div class="no">第 四 章</div><h2>戈友</h2><p>從戈5 到戈21，一個越來越大的家。</p></div>
+  </div>
+</section>
+<section class="sec dark">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">THE FAMILY</div><h3>戈友大家庭</h3><p>依戈友花名名單統計各屆 A、B、C 隊人數（不含 T 隊與隨隊師長），A+ 個人挑戰另列參賽人次。戈15 遇到疫情無法前往戈壁，在台灣完成「雲戈壁」，同樣加入戈友會。</p></div>
+    <div class="fam">
+      <div class="bars" id="barList"></div>
+      <div class="welcome">
+        <div class="n">50</div>
+        <h4>歡迎戈21 加入戈友會</h4>
+        <p>戈21 完賽名單成員已全數加入戈友會，這也是本屆最開心的一件事。</p>
+        <div class="abc"><div><b>10</b><span>A 隊</span></div><div><b>25</b><span>B 隊</span></div><div><b>15</b><span>C 隊</span></div></div>
+        <div class="awards" id="awardList"></div>
+      </div>
+    </div>
+    <div class="head" style="margin:56px 0 20px"><div class="eyebrow">GOBI 21</div><h3>戈21 六隊・同一個台大</h3><p>每一隊的任務不同，同樣重要。四座大獎屬於整個戈21。</p></div>
+    <div class="teams" id="teamList"></div>
+    <div class="assets" id="assetList"></div>
+    <div class="yts" id="ytList"></div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2>一起出發<span>一起到達</span></h2>
+    <p>謝謝每一位在場、與不在場，卻始終和戈友會站在一起的戈友。這一棒，我們會好好交給下一屆。</p>
+    <div class="next"><span>第十四屆委員已推派　會長推選中</span><span>2027 年 1 月　會員大會・會長交接</span></div>
+  </div>
+</section>
+
+<footer><div class="wrap">台大EMBA戈友會・第十三屆（2026）｜內容依會員大會、章程與戈友名單整理，標示「待確認」者以戈友會公告為準</div></footer>
+
+<script>
+const TBD = '<span class="tbd">待確認</span>';
+/* 全國E馬網站（GitHub Pages，含賽後成績） */
+const EMARA_URL = 'https://willleester.github.io/ntuemba-2026e/';
+/* 全國E馬 12/6 賽後成績：填入後首頁數字列與時間軸會顯示，例如 { n: '4', t: '全國E馬 冠軍組數', p: '全馬、半馬…' } */
+const EMARA_RESULT = { n: '3', t: '全國E馬團體冠軍組別', p: '拿下全馬、半馬、樂齡三個組別的團體冠軍，6 隊上台領團體獎，個人各組男女前 10 名有 28 人上榜。' };
+const DATA = {
+  stats: [
+    { n: '<em>497</em>', t: '歷屆戈友（ABC 隊）' },
+    { n: '<em>50</em>', t: '戈21 新加入戈友' },
+    { n: '4', t: '戈21 大會獎項' },
+    EMARA_RESULT ? { n: EMARA_RESULT.n, t: EMARA_RESULT.t } : { n: '12/6', t: '全國E馬成績・賽後公布', wait: true },
+    { n: '16', t: '第十三屆委員' },
+    { n: '9', t: '第十三屆幹部' }
+  ],
+  /* 壹：任內大事。next: true 為尚未發生（空心圓點） */
+  timeline: [
+    { d: '01.27', w: '週二', t: '會員大會・第十二／十三屆會長交接', p: '在台大綜合體育館 248 教室，冒著大雨完成交接。感謝第十二屆林大阿戈會長，帶領全戈執行長、CP 執行長完成戈20 與全國E馬。', links: [['會員大會報名表', 'https://forms.gle/gXkQzHZ14sf3jr4N6']] },
+    { d: '01', t: '組成第十三屆團隊', p: '副會長草上飛；新設資訊長（資料與照片系統化）、公關長（跨校與兩岸交流）、活動長（傳統活動之外的新聯誼）、醫療長（醫療復健資源）。' },
+    { d: '02.08', w: '週日', t: '戈21 黃T日', p: '清晨不到 10 度，歷屆老戈友一起參加戈21 黃T 啟動儀式，授旗給執行長阿帕次與戈21 執行團隊；從管院出發，在總圖、校門口、司令台、傅鐘留下大合照，戈21 正式啟程。',
+      pics: [['img/yt21-group.jpg', 1400, 1050, '戈21 黃T日大合照，管理學院一號館前'], ['img/yt21-run.jpg', 1000, 751, '黃T 啟程，跑過校園'], ['img/yt21-door.jpg', 675, 900, '戈友會會長晴天與戈21 執行長阿帕次，管院前']] },
+    { d: '02.08', w: '週日', t: '老戈友早餐會', tag: '新活動', p: '黃T日後在台大新月台舉辦老戈友早餐會，感謝 Coco 姐（戈19・堅持）贊助場地與早餐。約 60 位、戈5 到戈20 每一屆都有人回來；Kahoot 花名搶答只有安執學長 24 題全對。', links: [['玩玩看：戈友花名測驗（26 題）', 'https://forms.gle/xdE6TnprdHTZHRNg6']],
+      pics: [['img/breakfast.jpg', 1400, 1050, '老戈友早餐會大合照，台大新月台（感謝 Coco 姐贊助）'], ['img/bf-kahoot.jpg', 1000, 750, 'Kahoot 花名搶答前三名領獎'], ['img/bf-mingle.jpg', 1000, 750, '跨屆戈友交流']] },
+    { d: '04.18', t: '搖滾路跑・老戈友陪跑戈21', tag: '新活動', p: '推薦作為戈21 半馬／10K 資格賽，廣邀老戈友回來陪跑；鐵人學長提供戈友專屬團報優惠。', links: [['搖滾路跑活動頁', 'https://bao-ming.com/2026RNRTP']] },
+    { d: '05.08–12', t: '麗江慢活跑旅 × 交流體驗', tag: '新活動', p: '戈友會協辦（主辦：台北長跑扶輪社），高海拔慢跑結合旅行與交流；《運動筆記》報導麗江移訓。參加人數 ' + TBD, links: [['《運動筆記》麗江移訓報導', 'https://reurl.cc/ppjYbQ'], ['麗江跑旅報名表', 'https://forms.gle/ykmniiEtpk92LsS48']] },
+    { d: '06.06–07', t: '戈21 決選日', pics: [['img/finals-21.jpg', 1179, 783, '戈21 決選日大合照'], ['img/finals-share.jpg', 1100, 733, '會長分享：突破自己・傳承榮耀'], ['img/finals-pace.jpg', 675, 900, '老戈友陪跑準隊員'], ['img/finals-flag.jpg', 1000, 667, '舉旗領跑'], ['img/finals-cheer.jpg', 676, 900, '老戈友沿路加油']], p: '以會長身分分享「突破自己・傳承榮耀」；兩天都有老戈友陪跑。賽前整理戈1518、戈19 的經驗給執行團隊，並提供成軍原則建議。' },
+    { d: '06.23', t: '戈壁 20 周年・戈友黑 Polo 衫', p: '戈21 執行團隊協助、小羊設計師設計的通用紀念款；由戈友會致贈戈5、戈6 學長姐（當年成團時還沒有黑 Polo），各屆可加購，並做了登記查詢頁。', links: [['黑 Polo 衫登記表', 'https://forms.gle/HwN3oQiYRiEwFTk17']] },
+    { d: '08', t: '戈21 戰術傳承', p: '整理戈19／戈20 A 隊三天成績，設計戰術模擬遊戲與 A1／A2 配速工具，讓戈21 體會集團配置與應變。' },
+    { d: '08.27', t: '2026 全國E馬啟動', p: '邀請玉蝴蝶（許雅文）擔任總召，戈友會補助報名費、交通、餐費，隊員只負擔住宿；Coco 姐、安執學長贊助。', links: [['全國E馬隊員手冊', EMARA_URL], ['報名資料查詢', 'https://script.google.com/macros/s/AKfycbzZ7TXpa7BvYquF7OmI0LruNIQuvVxpJ1nZTk2cfl_jjwinr9H0IR8CYPqteMV7k5cF8g/exec'], ['大會活動資訊', 'https://bao-ming.com/eb/content/7117#33620']] },
+    { d: '09.13', w: '週日', t: '戈21 誓師大會', p: '老戈友到場祝福戈21：戈20 去年挑戰自己，今年成就他人；一群熱心付出的老戈友不斷協助與傳承，讓台大的戈壁挑戰最有紀律，也最有意義。' },
+    { d: '09.27', w: '週日', t: '戈21 送機・餐車早餐', tag: '新活動', p: '早上 8 點在管院一號館門口，四十多位老戈友穿上戈友黑 Polo，從戈5 到戈20 一起送戈21 出發。會長自費安排餐車，請戈21 和老戈友吃早餐，大獲好評。「臺大戈友有一個很奇怪的地方：戈壁明明跑完了，卻一直沒有畢業。」', img: 'img/sendoff-21.jpg', cap: '2026/9/27 老戈友送戈21 出發，管理學院一號館前（葛爸攝）' },
+    { d: '10.04–06', t: '敦煌迎接戈21 凱旋・桃園接機', p: '臨時飛往敦煌，在戈壁終點迎接戈21，10/6 與戈21 同班機返台；老戈友搭專車到桃園機場接機。戈21 拿下傳承超越獎、文化風範獎、奮進獎、沙克爾頓獎四座大獎。', img: 'img/finish.jpg', cap: '戈壁終點（歷屆照片示意）' },
+    { d: '10.15', t: '戈友會雲端相簿上線', p: '資訊長寶兒建置戈友會專屬相簿：戈友會活動、戈壁挑戰隊、全國E馬三本，戈21 照片陸續上傳。', links: [['戈友會活動相簿', 'https://u.pcloud.link/publink/show?code=kZtAaYJZ2lSJM7OSInJ04YK0bIziv5cezjyX'], ['戈壁挑戰隊相簿', 'https://u.pcloud.link/publink/show?code=kZwAaYJZ7weK9XawPPRpDpy0E1U0oYvqma07'], ['全國E馬相簿', 'https://u.pcloud.link/publink/show?code=kZU8N4JZcHiCPUvyV200bj4x5JyVfj4NScy0']] },
+    { d: '11.06', w: '週五', t: '戈21 感恩餐會', p: '台北花園大酒店，新一屆戈友正式加入戈友會的重要時刻，老戈友一起到場陪伴。' },
+    { d: '11.23', w: '週一', t: '戈友會委員會議暨聚餐', tag: '新活動', p: '疫情後第一次，從戈5 到戈21 每一屆都有委員出席（戈1518 由代理出席）。大家在神旺潮品集忠孝店聚餐交流，並討論三個議題：戈友會眷屬參與挑戰隊的資格、2027 年中歐戈賽參賽及組隊規劃、2027 年委員確認及會長改選。接下來將在 2027 年 1 月召開會員大會。', img: 'img/committee-1123.jpg', cap: '2026/11/23 戈友會委員會議暨聚餐，各屆委員合影', links: [['會前資料與議題', 'https://willleester.github.io/ntuemba-gobi-meeting/']] },
+    { d: '12.05–06', t: '全國E馬・花蓮東華大學', next: !EMARA_RESULT, p: '台大EMBA代表隊 52 人一起出發、一起到達。' + (EMARA_RESULT ? EMARA_RESULT.p : '成績 12/6 賽後公布。'), links: [['全國E馬隊員手冊', EMARA_URL]] },
+    { d: '12', t: '第十四屆委員推派完成', p: '2027 年第十四屆委員各屆都已推派，戈21 也加入委員會；會長由委員推選。', links: [['歷屆會長與委員名單', 'https://willleester.github.io/ntuemba-gobi-meeting/roster/']] },
+    { d: '2027.01', t: '會員大會・交棒第十四屆', next: true, p: '年度工作報告、財務決算、2027 計畫與預算，新舊任會長交接。' }
+  ],
+  voices: [
+    { t: '臺大EMBA 30 周年訪綱', p: '另回覆學院訪綱：從 2010 年戈五開始的故事，以及郭瑞祥院長十屆戈壁與戈壁管理學。' },
+    { t: '《遠見》專欄邀稿', p: '以台大戈友會會長身分談戈壁：玄奘之路、一起出發一起到達，傳承與陪伴才是真正的 KPI。' },
+    { t: '重啟人生・門外社分享', p: '在憲哥「重啟人生」分享戈壁經驗；擔任門外社豆漿補給爐主，主題「陪伴」。' }
+  ],
+  purposes: [
+    { i: '一', t: '對外代表台大EMBA參與國內外及兩岸戈友活動' },
+    { i: '二', t: '推動戈壁挑戰隊的籌備與組織' },
+    { i: '三', t: '聯繫台大歷屆戈友' },
+    { i: '四', t: '促進國際跨校戈友交流' }
+  ],
+  /* 貳：章程任務。st: done 完成／go 進行中／tbd 待確認 */
+  tasks: [
+    { t: '會員大會與會長交接', r: '章程：每年一次；工作報告、財務決算、下年度計畫預算、新舊任交接', st: 'done', li: ['2026/1/27 已辦理第十二／十三屆交接', '2027 年 1 月由本屆籌辦下一次會員大會'] },
+    { t: '委員與會長改選', r: '章程：每年 12 月第 1 週公告；任期 1/1–12/31', st: 'go', li: ['第十四屆委員各屆都已推派，戈21 已加入', '會長由第十四屆委員推選中'] },
+    { t: '戈壁挑戰隊籌組（戈21／戈22）', r: '宗旨二；主要活動：招募、誓師大會', st: 'go', li: ['戈21：黃T日、決選日、成軍、誓師，完賽並獲四大獎', '戈22 招募進行中'] },
+    { t: '誓師、送機、接機、慶功宴', r: '章程：戈友會主要活動', st: 'done', li: ['誓師大會：9/13', '送機：9/27 管院一號館，四十多位老戈友，會長自費安排餐車早餐', '接機：10/4 敦煌終點、10/6 桃園機場', '慶功宴：11/6 戈21 感恩餐會'] },
+    { t: '會員聯誼', r: '宗旨三；主要活動：舉辦會員聯誼', st: 'done', li: ['黃T日老戈友早餐會（約 60 位）', '搖滾路跑陪跑、決選日陪跑', '麗江慢活跑旅'] },
+    { t: '新會員入會', r: '章程：完成戈壁挑戰賽 A、B、C 隊並繳交會費', st: 'done', li: ['戈21 完賽名單 50 位已全數加入戈友會'] },
+    { t: '跨校與兩岸交流', r: '宗旨一、四；主要活動：促進跨校戈友聯誼', st: 'tbd', li: ['公關長負責：各校、大陸學校交流與交流團評估', '實際成果 ' + TBD] },
+    { t: '會費運用審核', r: '章程：委員會審核會費的運用', st: 'tbd', li: ['本屆審核方式 ' + TBD] },
+    { t: '戈友資產與資訊化', r: '宗旨三：聯繫歷屆戈友', st: 'done', li: ['戈友會雲端相簿（三本）', '戈壁 20 周年黑 Polo 衫', '戈友花名名單整理、重複花名清查'] },
+    { t: '全國E馬', r: '章程：全國E馬領隊由會長邀約、指派', st: 'done', li: ['總召玉蝴蝶（許雅文），12/5–6 花蓮東華大學', '全馬、半馬、樂齡團體冠軍', '贊助：Coco 姐、安執學長'] }
+  ],
+  issue: { t: '待討論：全國E馬的承辦方式', p: '章程補充說明指出，戈友會宗旨並未包含全國E馬的籌辦，且會員多不是全國E馬參賽者；建議參考他校由管院、校友會或社團承辦，且全國E馬與戈壁的帳務應分開。2026 年仍由戈友會主導，明年的承辦方式與帳務分開，建議在 2027 年會員大會討論。' },
+  /* 參：幹部。lead: 章程職務；isNew: 本屆新設 */
+  officers: [
+    { mk: '晴', r: '會長', nm: '晴天', real: '李明倫', p: '戈19 A 隊、戈20 執行團隊。', lead: true },
+    { mk: '草', r: '副會長', nm: '草上飛', real: '蘇炫旭', p: '戈20。', lead: true },
+    { mk: '阿', r: '戈壁挑戰隊領隊', nm: '阿帕次', real: '陳建昇', p: '戈21 執行長。', lead: true },
+    { mk: '玉', r: '全國E馬總召', nm: '玉蝴蝶', real: '許雅文', p: '2026 全國E馬・花蓮東華大學。', lead: true },
+    { mk: '寶', r: '資訊長', nm: '寶兒', real: '王寶慶', p: '戈友資料、照片與歷年資料系統化；建置戈友會雲端相簿。', isNew: true },
+    { mk: '路', r: '公關長', nm: '路永佳', real: '', p: '和各校、大陸學校多交流，評估交流團。', isNew: true },
+    { mk: '明', r: '活動長', nm: '明月', real: '簡秀芬（Mimi）', p: '黃T日、決選日、誓師大會之外，規劃早餐會、陪跑、聚餐等新活動。', isNew: true },
+    { mk: '骨', r: '醫療長', nm: '強骨戈', real: '吳孟晃', p: '提供戈友醫療、復健資訊與資源。', isNew: true },
+    { mk: '芙', r: '財務長', nm: '飛躍芙蓉', real: '盧靜足', p: '戈友會經費、贊助與各項活動收支。' }
+  ],
+  /* 第十三屆委員（「第13屆常委」工作表） */
+  committee: [
+    ['戈5', ['條子・陳錦源 <small>95A</small>']], ['戈6', ['小薇・毛小薇 <small>98A</small>']], ['戈7', ['員外・段繼明 <small>99B</small>']],
+    ['戈8', ['寒天・張振營 <small>99B</small>']], ['戈9', ['瑜伽熊・賴慧明 <small>88B</small>']], ['戈10', ['藍柏吉妮・陳淑儒 <small>96C</small>']],
+    ['戈11', ['史丹・林茂裕 <small>103A</small>']], ['戈12', ['賴打・賴國揚 <small>105C</small>']], ['戈13', ['粉紅喵・蔡青芬 <small>100C</small>']],
+    ['戈14', ['思汗・黃仕翰 <small>105B</small>', '14戈・蔡晉暉 <small>107C</small>']],
+    ['戈1518', ['繁星・宋佳欣 <small>105台旦</small>', '史艷文・黃金池 <small>106B</small>']],
+    ['戈19', ['林大阿戈・林志文 <small>109C</small>', '晴天・李明倫 <small>110A</small>']],
+    ['戈20', ['草上飛・蘇炫旭 <small>110A</small>', 'Sarina・林瑟宜 <small>112C</small>']]
+  ],
+  /* 歷屆委員：[屆別, 第十二屆, 第十一屆, 第十屆, 第九屆] */
+  committeeHist: [
+    ['戈5', '寶馬・黃智文', '寶馬・黃智文', '苦行僧・張中堅', '王子'],
+    ['戈6', '小薇・毛小薇', '超人・于耀國', '足爽・江世明', '百科・張志遠'],
+    ['戈7', '超人・于耀國', '巫婆・李作君', '巫婆・李作君', '小叮噹・許彩瑱'],
+    ['戈8', '安公子・陳俞安', '安公子・陳俞安', '老外・謝弘埕', '赤兔・林振德'],
+    ['戈9', '雅典娜・李惠琪', '喬治王・魏早吉', '射手・王議德', '真是棒・James Lin'],
+    ['戈10', '藍柏吉妮・陳淑儒', '卡莫兒・詹惠珠', '飛鷹・黃琛晰', '小飛象・Sean'],
+    ['戈11', '史丹・林茂裕', '生化人・陳昌甫', '可汗・蔣清河', '客拉客'],
+    ['戈12', '泰哥・陳俊仲', '達摩・李世達', '愛莉兒・柳妙貞<br>金鋼狼・陳啟桐', '金鋼狼・陳啟桐<br>YT・史瑞克'],
+    ['戈13', '孟郎・杜孟郎<br>勇神・黃永紳', '降龍・蔡尚融<br>裴帥・黃文俊', '孟郎・杜孟郎<br>格格・王翊菲', '鐵人・林澤浩<br>花和尚・曾崇育'],
+    ['戈14', '馬修・翁楠凱<br>雷神・王懷宇', '馬修・翁楠凱<br>雷神・王懷宇', '強戈・王嘉昇<br>蘭陵王・周輝政', '小辣椒・郭乃華<br>波妞・林曉芸'],
+    ['戈1518', '黑魔女・劉珠玲<br>小英・謝秀英', '咖飛・何炳霖<br>沙公・謝明忠', '聶隱娘・吳幸娟<br>米雪・謝惠玲', '風哥・徐誠斌<br>健健美・曾建興'],
+    ['戈19', '林大阿戈・林志文<br>晴天・李明倫', '', '', '']
+  ],
+  /* 歷屆院領導（使用者提供名單；同一位師長可帶多屆，會重複出現） */
+  mentors: [
+    ['戈五', '道長', '吳青松', '院領導'], ['戈六', '大帥', '黃崇興', '院領導'],
+    ['戈七', '小飛俠', '郭瑞祥', '院領導'], ['戈八', '大仁哥', '李吉仁', '院領導'], ['戈九', '蟹老闆', '謝明慧', '院領導'], ['戈十', '機長', '陳良基', '院領導'],
+    ['戈十一', '風吹沙', '柯承恩', '院領導'], ['戈十二', '修哥', '李存修', '院領導'], ['戈十三', '湯伯通', '湯明哲', '院領導'],
+    ['戈十四', '小飛俠', '郭瑞祥', '院領導'], ['戈十八', '古月今人', '胡星陽', '院領導'], ['戈十九', '小飛俠', '郭瑞祥', '院領導'],
+    ['戈二十', '飛影', '魏志平', '院領導'], ['戈二十一', '令狐沖', '何耕宇', '院領導']
+  ],
+  /* 肆：各屆人數（戈友花名名單；戈21 為正式名單） */
+  /* 只算 A、B、C 隊（不含 T 隊、隨隊師長）；戈15 疫情期間在台灣完成「雲戈壁」，名單未標隊別，以 36 人計 */
+  classes: [
+    ['戈五', 21], ['戈六', 20], ['戈七', 17], ['戈八', 18], ['戈九', 31], ['戈十', 47], ['戈十一', 28], ['戈十二', 38],
+    ['戈十三', 24], ['戈十四', 48], ['戈15', 36, false, '雲戈壁'], ['戈十八', 24], ['戈十九', 47], ['戈二十', 48], ['戈21', 50, true]
+  ],
+  /* A+ 個人挑戰：以參賽人次列出；A+ 成員須曾完成 A 或 B 隊，已含在 ABC 隊人數中，不另加總 */
+  aplus: [['戈十七', 7], ['戈十九', 9], ['戈二十', 3], ['戈21', 5]],  /* 戈21 A+：張璁、林金財、王凌卿、林志文、張善順 */
+  awards: ['傳承超越獎', '文化風範獎', '奮進獎', '沙克爾頓獎'],
+  /* 戈21 六隊：順序依隊別結構（不是排名），T 隊收尾。img 填代表照路徑，空字串顯示「代表照待補」。不放可比較的數字 */
+  teams21: [
+    { k: 'A', s: '競賽隊', h: '拚到第六人，每一位都是成績的一部分', p: 'A 隊比的是團隊前六名的成績。戈21 A 隊三天每天都奮力一搏，十名隊友都有貢獻和價值。', img: 'img/team-a.jpg' },
+    { k: 'B1', s: '快樂金牌小隊', h: '有速度，也一起完成', p: '一個月前還沒有信心，四天卻展現金牌小隊的實力。台大陣容整齊，B1 的實力勝過一些學校的 A 隊。', img: 'img/team-b1.jpg' },
+    { k: 'B2', s: '一起出發，一起到達', h: '四天全員走在一起、同時完賽', p: '連續四天所有隊員一起出發、一起到達，舉著台大黑風旗，展現紀律與團隊，成為沙漠中最耀眼的隊伍。', img: 'img/team-b2.jpg' },
+    { k: 'C', s: '體驗隊', h: '只有一天，也帶著 B 隊的態度', p: '即使只有一天體驗，也一樣認真練習；有紀律、有速度地完成，並用心迎接 A、B 隊歸來。', img: 'img/team-c.jpg' },
+    { k: 'A+', s: '個人挑戰', h: '一天 121 公里，也停下來幫助需要的人', p: '挑戰自己、享受賽道，也願意協助隊友與賽道上需要幫助的人，一天完成 121 公里。', img: 'img/team-aplus.jpg' },
+    { k: 'T', s: '執行團隊', h: '九個月無怨付出，利他精神最完整的樣子', p: '戈20 學長姐去年挑戰自己，今年成就他人；盡心盡力陪伴戈21，讓戈21 更好、更耀眼。', img: 'img/team-t.jpg' }
+  ],
+  assets: [
+    { i: '相', t: '戈友會雲端相簿', p: '資訊長寶兒建置，三本相簿：<a href="https://u.pcloud.link/publink/show?code=kZtAaYJZ2lSJM7OSInJ04YK0bIziv5cezjyX" target="_blank" rel="noopener">戈友會活動</a>、<a href="https://u.pcloud.link/publink/show?code=kZwAaYJZ7weK9XawPPRpDpy0E1U0oYvqma07" target="_blank" rel="noopener">戈壁挑戰隊</a>、<a href="https://u.pcloud.link/publink/show?code=kZU8N4JZcHiCPUvyV200bj4x5JyVfj4NScy0" target="_blank" rel="noopener">全國E馬</a>。密碼：gobirun' },
+    { i: '衫', t: '戈壁 20 周年黑 Polo 衫', p: '通用紀念款，戈友會致贈戈5、戈6 學長姐，各屆戈友可加購。' },
+    { i: '名', t: '戈友花名名單', p: '整理戈5 到戈21 戈友與花名，清查重複花名，作為資訊化的第一步。' }
+  ],
+  yellowTs: [
+    ['img/yellowt-14.jpg', '戈14'], ['img/yellowt-18.jpg', '戈18'], ['img/yellowt-19.jpg', '戈19'], ['img/yellowt-20.jpg', '戈20'], ['img/yellowt-21.jpg', '戈21']
+  ]
+};
+
+const $ = id => document.getElementById(id);
+$('statList').innerHTML = DATA.stats.map(s => `<div class="stat${s.wait ? ' wait' : ''}"><b>${s.n}</b><span>${s.t}</span></div>`).join('');
+/* 時間軸照片：第一張大合照獨立一排，其餘活動過程照兩張一排；寬度依原比例分配，所以同排高度一致、不裁切 */
+const picRow = list => `<div class="pics">${list.map(([src, w, h, cap]) => `<figure style="flex:${(w / h).toFixed(3)}"><img src="${src}" alt="${cap}" width="${w}" height="${h}" loading="lazy"><figcaption>${cap}</figcaption></figure>`).join('')}</div>`;
+$('timeline').innerHTML =DATA.timeline.map(e => `<li${e.next ? ' class="next"' : ''}><div class="d">${e.d}${e.w ? `<small>${e.w}</small>` : ''}</div><div>
+  <h4>${e.t}${e.tag ? `<span class="tag">${e.tag}</span>` : ''}</h4><p>${e.p}</p>
+  ${e.links ? `<div class="links">${e.links.map(([l, u]) => u ? `<a href="${u}" target="_blank" rel="noopener">${l}</a>` : `<span class="tbd">${l}・網址待上線</span>`).join('')}</div>` : ''}
+  ${e.pics ? `<div class="gallery">${picRow(e.pics.slice(0, 1))}${e.pics.slice(1).reduce((rows, p, i) => (i % 2 ? rows[rows.length - 1].push(p) : rows.push([p]), rows), []).map(picRow).join('')}</div>` : ''}
+  ${e.img ? `<figure class="pic"><img src="${e.img}" alt="${e.cap}" loading="lazy"><figcaption>${e.cap}</figcaption></figure>` : ''}</div></li>`).join('');
+$('voiceList').innerHTML = DATA.voices.map(v => `<div><b>${v.t}</b><span>${v.p}</span></div>`).join('');
+$('purposeList').innerHTML = DATA.purposes.map(p => `<div><i>${p.i}</i><b>${p.t}</b></div>`).join('');
+const ST = { done: '完成', go: '進行中', tbd: '待確認' };
+$('taskList').innerHTML = DATA.tasks.map(k => `<div class="task"><div class="row"><h4>${k.t}</h4><span class="st ${k.st}">${ST[k.st]}</span></div>
+  <div class="rule">${k.r}</div><ul>${k.li.map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('issueBox').innerHTML = `<h4>${DATA.issue.t}</h4><p>${DATA.issue.p}</p>`;
+$('officerList').innerHTML = DATA.officers.map(o => `<div class="off${o.lead ? ' lead' : ''}"><div class="mk">${o.mk}</div><div>
+  <div class="r">${o.r}${o.isNew ? '<span class="new">本屆新設</span>' : ''}</div>
+  <div class="nm">${o.nm}${o.real ? `<small>${o.real}</small>` : ''}</div><p>${o.p}</p></div></div>`).join('');
+$('committee').innerHTML = DATA.committee.map(([g, ps]) => `<tr><td>${g}</td><td>${ps.join('　／　')}</td></tr>`).join('');
+$('committeeHist').innerHTML = DATA.committeeHist.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
+$('mentorList').innerHTML = DATA.mentors.map(([g, nick, nm, role]) => `<div class="mentor"><div class="g">${g}・${role}</div><b>${nick}</b><span>${nm}</span></div>`).join('');
+const max = Math.max(...DATA.classes.map(c => c[1]));
+$('barList').innerHTML = DATA.classes.map(([g, n, isNew, note]) => `<div class="bar-row${isNew ? ' new' : ''}"><b>${g}${note ? `<small>${note}</small>` : ''}</b><div class="track"><i style="width:${Math.round(n / max * 100)}%"></i></div><span>${n}</span></div>`).join('')
+  + `<div class="aplus"><b>A+ 個人挑戰</b><span>共 ${DATA.aplus.reduce((a, x) => a + x[1], 0)} 人次。參加 A+ 須曾完成 A 或 B 隊，成員都已是戈友，不另計入總數。</span><div>${DATA.aplus.map(([g, n]) => `<em>${g} A+　${n}</em>`).join('')}</div></div>`;
+$('teamList').innerHTML = DATA.teams21.map(t => `<div class="team21"><div class="ph">${t.img ? `<img src="${t.img}" alt="戈21 ${t.k} 隊" loading="lazy">` : `${t.k} 隊代表照待補`}</div>
+  <div class="tx"><div class="lb"><b>${t.k}</b><span>${t.s}</span></div><h4>${t.h}</h4><p>${t.p}</p></div></div>`).join('');
+$('awardList').innerHTML =DATA.awards.map(a => `<div>${a}</div>`).join('');
+$('assetList').innerHTML = DATA.assets.map(a => `<div class="asset"><i>${a.i}</i><h4>${a.t}</h4><p>${a.p}</p></div>`).join('');
+$('ytList').innerHTML = DATA.yellowTs.map(([src, cap]) => `<figure><img src="${src}" alt="${cap} 黃T日大合照" loading="lazy"><figcaption>${cap} 黃T日</figcaption></figure>`).join('');
+</script>
+</body>
+</html>
